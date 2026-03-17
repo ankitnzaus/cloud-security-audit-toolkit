@@ -132,6 +132,3 @@ pytest
 - add more cloud rules
 - package the tool for pip install
 
-## Interview-friendly explanation
-
-This project is a simple Python CLI tool that simulates a basic cloud configuration audit. It reads a JSON file, checks it against a small set of security rules, and returns a report with issue severity. I kept the architecture modular by separating file loading, rule checking, and report generation so the project is easier to test and extend.
