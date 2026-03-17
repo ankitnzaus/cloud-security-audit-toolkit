@@ -1,0 +1,32 @@
+{
+  "storage_buckets": [
+    {
+      "name": "private-backups",
+      "public": false,
+      "encrypted": true
+    }
+  ],
+  "security_groups": [
+    {
+      "name": "app-sg",
+      "open_ports": [80, 443],
+      "source": "10.0.0.0/16"
+    }
+  ],
+  "iam_users": [
+    {
+      "username": "ankit",
+      "mfa_enabled": true
+    }
+  ],
+  "databases": [
+    {
+      "name": "orders-db",
+      "public_access": false,
+      "encrypted": true
+    }
+  ],
+  "logging": {
+    "enabled": true
+  }
+}

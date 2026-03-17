@@ -1,0 +1,32 @@
+{
+  "storage_buckets": [
+    {
+      "name": "public-assets",
+      "public": true,
+      "encrypted": false
+    }
+  ],
+  "security_groups": [
+    {
+      "name": "web-sg",
+      "open_ports": [22, 80, 443],
+      "source": "0.0.0.0/0"
+    }
+  ],
+  "iam_users": [
+    {
+      "username": "admin",
+      "mfa_enabled": false
+    }
+  ],
+  "databases": [
+    {
+      "name": "customer-db",
+      "public_access": true,
+      "encrypted": false
+    }
+  ],
+  "logging": {
+    "enabled": false
+  }
+}
